@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Priti Mane | Frontend Developer</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body{
+  background:#f3f4f6;
+  color:#333;
+  line-height:1.6;
+}
+
+/* HEADER */
+header{
+  background:linear-gradient(135deg,#4f46e5,#6366f1);
+  color:#fff;
+  text-align:center;
+  padding:50px 20px;
+}
+
+header h1{
+  font-size:2.5rem;
+}
+
+header p{
+  margin-top:10px;
+  font-size:1.1rem;
+}
+
+/* MAIN CONTAINER */
+main{
+  max-width:1000px;
+  margin:auto;
+  padding:40px 20px;
+}
+
+img{
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  text-align: center;
+  display: block;
+  margin: 0 auto;
+}
+
+/* PROFILE (SPECIAL DESIGN) */
+.profile{
+  background:#fff;
+  padding:30px;
+  border-radius:16px;
+  box-shadow:0 10px 20px rgba(0,0,0,0.08);
+  margin-bottom:40px;
+  text-align:center;
+}
+
+.profile h2{
+  color:#4f46e5;
+  margin-bottom:15px;
+}
+
+/* COMMON SECTION STYLE */
+.section{
+  background:#fff;
+  padding:25px;
+  margin-bottom:30px;
+  border-radius:12px;
+  border-left:6px solid #4f46e5;
+  box-shadow:0 6px 15px rgba(0,0,0,0.06);
+}
+
+.section h2{
+  color:#4f46e5;
+  margin-bottom:15px;
+}
+
+/* SKILLS */
+.skills ul{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:10px;
+  list-style:none;
+}
+
+.skills li{
+  background:#eef2ff;
+  padding:10px;
+  border-radius:8px;
+  text-align:center;
+}
+
+/* PROJECTS */
+.projects h3{
+  margin-top:10px;
+}
+
+.projects span{
+  font-size:0.9rem;
+  color:#666;
+}
+
+.projects ul{
+  margin-top:10px;
+  padding-left:20px;
+}
+
+/* EXPERIENCE & EDUCATION */
+.experience h3,
+.education h3{
+  margin-top:10px;
+}
+
+.experience span,
+.education span{
+  font-size:0.9rem;
+  color:#666;
+}
+
+/* CONTACT */
+.contact p{
+  margin-bottom:8px;
+}
+
+a{
+  color:#4f46e5;
+  text-decoration:none;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:20px;
+  background:#e0e7ff;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Priti Mane</h1>
+  <p>Frontend Developer | HTML • CSS</p>
+</header>
+
+<main>
+  
+<img src="Progile.jpeg"  alt="profile photo" width="100px" ><br>
+  <!-- PROFILE -->
+  <div class="profile">
+    <h2>Profile</h2>
+    <p>
+      Entry-level Frontend Developer with a strong foundation in HTML and CSS.
+      Passionate about building responsive websites and real-life problem-solving
+      projects. Looking for opportunities to grow through internships and junior
+      developer roles.
+    </p>
+  </div>
+
+  <!-- ABOUT -->
+  <div class="section about">
+    <h2>About Me</h2>
+    <p>
+      Motivated Frontend Developer with hands-on experience in building responsive
+      and user-friendly web interfaces using HTML and CSS. I enjoy creating clean,
+      structured, and accessible webpages and I am eager to grow through real-world
+      projects and internships.
+    </p>
+  </div>
+
+  <!-- SKILLS -->
+  <div class="section skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML5 & Semantic HTML</li>
+      <li>CSS3</li>
+      <li>MS word </li>
+      <li>SQL</li>
+      <li>Git</li>
+      <li>Forms & Tables</li>
+    </ul>
+  </div>
+
+  <!-- PROJECTS -->
+  <div class="section projects">
+    <h2>Projects</h2>
+    <h3>Smart Dustbin – Real Life Problem Solution</h3>
+    <span>Academic Mini Project</span>
+    <p>
+      Smart Dustbin is a real-life solution designed to improve waste management
+      by detecting garbage levels and preventing overflow.
+    </p>
+    <ul>
+      <li>Monitors garbage level</li>
+      <li>Prevents overflow</li>
+      <li>Supports cleanliness initiatives</li>
+      <li>UI designed using HTML & CSS</li>
+    </ul>
+    <p><strong>Technologies:</strong> HTML, CSS, IoT Concepts</p>
+  </div>
+
+  <!-- EXPERIENCE -->
+  <div class="section experience">
+    <h2>Experience</h2>
+    <h3>Frontend Developer (Intern)</h3>
+    <span>Design and develop the frontend with the help of html & css.</span>
+    <ul>
+      <li>Designed responsive pages</li>
+      <li>Improved UI consistency</li>
+      <li>Worked with structured layouts</li>
+    </ul>
+  </div>
+
+  <!-- EDUCATION -->
+  <div class="section education">
+    <h2>Education</h2>
+    <h3>Diploma – Computer Technology</h3>
+    <span>Priyadarshini Bhagwati College of Engineering & Polytechnic</span>
+
+    <h3>B.Tech – Computer Engineering</h3>
+    <span>Suryoday College of Engineering & Technology, Nagpur</span>
+  </div>
+
+  <!-- CERTIFICATIONS -->
+  <div class="section certifications">
+    <h2>Certifications</h2>
+    <ul>
+      <li>HTML Programming – Cammence academy</li>
+      <li>CSS Programming – Commence academy</li>
+    </ul>
+  </div>
+
+  <!-- CONTACT -->
+  <div class="section contact">
+    <h2>Contact</h2>
+    <p>📞 7821984218</p>
+    <p>📧 <a href="mailto:manepriti596@gmail.com">manepriti596@gmail.com</a></p>
+    <p>📍 Nagpur, Maharashtra</p>
+  </div>
+
+</main>
+
+<footer>
+  <p>© 2026 Priti Mane | Frontend Developer</p>
+</footer>
+
+</body>
+</html>
